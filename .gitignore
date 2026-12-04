@@ -1,0 +1,21 @@
+# Arquivos temporários e de travamento do Excel
+~$*.xlsx
+~$*.xlsm
+~$*.xlsb
+
+# Arquivos de sistema
+Thumbs.db
+.DS_Store
+
+# Cache do VS Code
+.vscode/
+
+# Executáveis e planilhas compiladas
+*.xlsb
+*.xlsx
+*.xlsm
+*.xls
+
+# Ignorar todo o conteúdo da dist, exceto o arquivo de preservação
+dist/*
+!dist/.gitkeep
