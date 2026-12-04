@@ -3,7 +3,6 @@
 [![Excel](https://img.shields.io/badge/Excel-.XLSB-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)](#)
 [![VBA](https://img.shields.io/badge/VBA-Automated-blue?style=for-the-badge)](#)
 [![SQL](https://img.shields.io/badge/SQL-Server-CC292B?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)](#)
-[![Data Source](https://img.shields.io/badge/Insumos-NICE_CXone-00A4EF?style=for-the-badge)](#)
 [![Granularidade](https://img.shields.io/badge/Visão-Intraday_&_Mensal-orange?style=for-the-badge)](#)
 
 O **Sumário Executivo** é a evolução analítica do ecossistema de monitoramento operacional. Além de preservar a visibilidade tática dos intervalos de 30 minutos, o projeto consolida o **resultado mensal** e introduz cortes multidimensionais de tempo, permitindo diagnosticar desvios de planejamento, sazonalidades e tendências de performance em múltiplos horizontes.
