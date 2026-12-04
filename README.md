@@ -298,7 +298,6 @@ sumario-executivo/
 │       └── dash-volumetria-ns-semana.png
 ├── dist/                                       # Diretório local do executável (.xlsb ignorado no Git)
 │   └── .gitkeep
-├── docs/                                       # Dicionário de regras de negócio e documentação técnica
 └── src/
     ├── sql/                                    # Queries e views de agregação intraday e histórica (MTD)
     └── vba/                                    # Código-fonte VBA extraído e modularizado
