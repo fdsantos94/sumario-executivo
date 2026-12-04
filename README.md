@@ -6,7 +6,7 @@
 [![Data Source](https://img.shields.io/badge/Insumos-NICE_CXone-00A4EF?style=for-the-badge)](#)
 [![Granularidade](https://img.shields.io/badge/Visão-Intraday_&_Mensal-orange?style=for-the-badge)](#)
 
-O **Sumário Executivo** é a evolução analítica do ecossistema de monitoramento operacional alimentado por insumos do **NICE CXone**. Além de preservar a visibilidade tática dos intervalos de 30 minutos, o projeto consolida o **resultado mensal (MTD)** e introduz cortes multidimensionais de tempo, permitindo diagnosticar desvios de planejamento, sazonalidades e tendências de performance em múltiplos horizontes.
+O **Sumário Executivo** é a evolução analítica do ecossistema de monitoramento operacional. Além de preservar a visibilidade tática dos intervalos de 30 minutos, o projeto consolida o **resultado mensal** e introduz cortes multidimensionais de tempo, permitindo diagnosticar desvios de planejamento, sazonalidades e tendências de performance em múltiplos horizontes.
 
 ---
 
@@ -23,7 +23,7 @@ A modelagem de dados foi estruturada para permitir navegação fluida entre o mi
 | Dimensão | Granularidade | Objetivo Analítico |
 | :--- | :--- | :--- |
 | **Intervalo** | Janelas de 30 min | Identificar picos de tráfego intraday, gargalos de fila e aderência de escala. |
-| **Dia** | Diária (MTD) | Acompanhar a evolução diária dos KPIs e o ritmo de atingimento das metas acumuladas no mês. |
+| **Dia** | Diária | Acompanhar a evolução diária dos KPIs e o ritmo de atingimento das metas acumuladas no mês. |
 | **Dia da Semana** | Seg a Sex | Mapear padrões recorrentes de comportamento operacional ao longo da semana útil. |
 | **Turno** | Manhã, Tarde | Comparar eficiência operacional, curva de TMA e entrega de SLA entre diferentes faixas horárias. |
 | **Semana** | 1ª a 5ª Semana | Avaliar a estabilidade operacional semana a semana e medir o impacto de planos de ação. |
@@ -34,13 +34,13 @@ A modelagem de dados foi estruturada para permitir navegação fluida entre o mi
 ## 📊 Painéis Executivos & Dashboards
 
 ### 1. Dashboard OnePage (Consolidado Executivo)
-Centralizador estratégico com visão macro integrada do acumulado mensal (MTD), projetado para leitura executiva imediata.
+Centralizador estratégico com visão macro integrada do acumulado mensal, projetado para leitura executiva imediata.
 
 ![Dashboard OnePage](assets/img/dash-onepage.png)
 
 - **Pontos Altos:**
-  - **KPIs de Alto Impacto:** 12 cartões consolidados cobrindo volumetria (*Planejadas, Oferecidas, Atendidas, Abandonadas*), tempos (*TMA/TME*), dimensionamento (*HC Planejado vs. Realizado*, *Taxa de Ocupação*), transferências e pausas.
-  - **Gauge Dinâmico de SLA & Aderência Diária:** Medidor de Nível de Serviço (%NS) integrado ao histórico visual de *Dias Entregues vs. Não Entregues* ao longo do mês.
+  - **KPIs de Alto Impacto:** Cartões consolidados cobrindo volumetria (*Planejadas, Oferecidas, Atendidas, Abandonadas*), tempos (*TMA/TME*), dimensionamento (*HC Planejado vs. Realizado*, *Taxa de Ocupação, transferências e pausas*).
+  - **Valocímetro Dinâmico de SLA & Aderência Diária:** Medidor de Nível de Serviço (%NS) integrado ao histórico visual de *Dias Entregues vs. Não Entregues* ao longo do mês.
 
 ---
 
@@ -95,7 +95,7 @@ Análise focada na representatividade diária de um único indicador selecionado
 
 - **Pontos Altos:**
   - **Segmentação de Demanda:** Separa automaticamente os dias de *Alta Demanda* vs. *Baixa Demanda*, destacando os dias de pico em laranja com seus respectivos pesos percentuais.
-  - **Índice de Concentração:** Gauge radial indicando quanto do volume total do mês está concentrado nos dias de maior pico.
+  - **Índice de Concentração:** Medidor radial indicando quanto do volume total do mês está concentrado nos dias de maior pico.
 
 ---
 
@@ -272,7 +272,7 @@ Consolidação tabular comparando os turnos **Manhã** e **Tarde**, com abertura
 ```text
 sumario-executivo/
 ├── assets/
-│   └── img/                                    # Capturas de tela dos 23 painéis e visões analíticas
+│   └── img/                                    # Capturas de tela dos painéis e visões analíticas
 │       ├── analitico-dia-semana.png
 │       ├── analitico-dia.png
 │       ├── analitico-intervalo.png
